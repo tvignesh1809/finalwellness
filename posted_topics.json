@@ -1,6 +1,5 @@
 {
   "used_myths": [
-    "Exercising or staying active during a normal pregnancy is unsafe and significantly increases the risk of miscarriage.",
     "Using personal lubricant indicates a lack of sexual arousal or an underlying medical dysfunction.",
     "Severe, unbearable pain during menstruation is completely normal and something every woman must tolerate without medical help.",
     "Male age does not affect fertility, and men can easily father healthy children at any age without risks.",
@@ -29,7 +28,8 @@
     "You cannot get pregnant if you have sexual intercourse during your period.",
     "Specific sexual positions guarantee pregnancy or allow you to choose the baby's gender.",
     "Women who have never given birth cannot safely use Intrauterine Devices like the Copper-T.",
-    "The clitoris is only a small external bump with no extensive internal anatomical structure."
+    "The clitoris is only a small external bump with no extensive internal anatomical structure.",
+    "Routine blood tests and standard health checkups automatically screen for all sexually transmitted infections."
   ],
-  "category_index": 4
+  "category_index": 5
 }

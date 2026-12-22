@@ -1,6 +1,5 @@
 {
   "used_myths": [
-    "Pregnant women must eat double their normal food intake to nourish the baby properly.",
     "Masturbation causes physical weakness, hair loss, memory decline, and reduced semen production in men.",
     "Washing your hair or taking a bath during your period disrupts menstrual flow and causes health complications.",
     "Using emergency contraceptive pills permanently damages a woman's future fertility and prevents natural conception.",
@@ -29,7 +28,8 @@
     "Menstrual blood is dirty, impure, or toxic waste released by the body to flush out internal impurities.",
     "Infertility is solely a female health issue and always originates from the woman's body.",
     "Getting a vasectomy reduces a man's testosterone levels, sexual drive, and overall physical strength.",
-    "Frequent sexual intercourse or childbirth permanently stretches the vagina, causing it to lose its natural elasticity."
+    "Frequent sexual intercourse or childbirth permanently stretches the vagina, causing it to lose its natural elasticity.",
+    "Sexually transmitted infections (STIs) always display visible physical symptoms like pain, rashes, or unusual discharge."
   ],
-  "category_index": 4
+  "category_index": 5
 }
